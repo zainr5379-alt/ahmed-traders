@@ -1,10 +1,71 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#08752d"><meta name="description" content="Ahmed Traders offline wholesale shop manager"><title>Ahmed Traders — Offline Shop</title><link rel="manifest" href="/static/manifest.json"><style>
-:root{--green:#08752d;--dark:#12351f;--bg:#f3f6f3;--line:#dce5dd;--muted:#657568}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:#17251b;font:15px system-ui,-apple-system,Segoe UI,sans-serif}header{background:var(--dark);color:white;padding:16px max(16px,calc((100% - 1200px)/2));display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}header h1{font-size:20px;margin:0}header small{display:block;color:#c7dfcc}.status{font-size:12px;background:#e4f4e7;color:#145b2b;padding:7px 10px;border-radius:30px}.wrap{max-width:1200px;margin:auto;padding:18px}.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:16px}.tabs button,.btn{border:0;border-radius:9px;padding:10px 14px;background:#e4ece5;color:#183b23;font-weight:650;cursor:pointer}.tabs button.active,.btn.primary{background:var(--green);color:white}.btn.danger{background:#ffe7e4;color:#a3261a}.btn.small{padding:6px 9px;font-size:12px}.panel{background:white;border:1px solid var(--line);border-radius:14px;padding:16px;margin-bottom:16px}.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}.stat{background:#f7faf7;border:1px solid var(--line);border-radius:12px;padding:14px}.stat b{font-size:22px;display:block;margin-top:5px}.muted{color:var(--muted);font-size:13px}.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:12px}.product{border:1px solid var(--line);border-radius:12px;padding:12px;background:#fff}.product h3{font-size:15px;margin:0 0 6px}.price{font-size:19px;font-weight:750;color:var(--green)}.row{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}.field{display:flex;flex-direction:column;gap:5px;margin-bottom:10px;flex:1;min-width:130px}input,select,textarea{width:100%;border:1px solid #cbd8ce;border-radius:8px;padding:10px;font:inherit;background:white}label{font-size:13px;font-weight:650}.formrow{display:flex;gap:10px;flex-wrap:wrap}table{width:100%;border-collapse:collapse;font-size:14px}th,td{text-align:left;padding:10px 8px;border-bottom:1px solid var(--line)}th{color:var(--muted);font-size:12px}.tablewrap{overflow:auto}.hide{display:none!important}.qty{width:72px}.total{font-size:22px;font-weight:800;color:var(--green)}.notice{background:#fff7dc;border:1px solid #f0df9d;padding:12px;border-radius:10px;margin-bottom:14px}.empty{padding:30px;text-align:center;color:var(--muted)}footer{text-align:center;color:var(--muted);font-size:12px;padding:18px}@media(max-width:700px){.stats{grid-template-columns:repeat(2,1fr)}.wrap{padding:12px}.panel{padding:12px}table{min-width:580px}}
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#08285f"><meta name="description" content="Ahmed Traders offline wholesale shop manager"><title>Ahmed Traders — Offline Shop</title><link rel="manifest" href="/static/manifest.json"><style>
+:root{--green:#124a9c;--dark:#08285f;--bg:#f3f6fc;--line:#dce5f2;--muted:#64748b;--gold:#f4c542;--blue:#1769d2}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:#15233b;font:15px system-ui,-apple-system,Segoe UI,sans-serif}
+header{background:linear-gradient(125deg,#061d4d 0%,#0b3d85 58%,#1769d2 100%);color:white;padding:18px max(16px,calc((100% - 1200px)/2));display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;box-shadow:0 5px 22px #08285f25}
+.brand{display:flex;align-items:center;gap:12px;min-width:0}
+.brand-mark{width:54px;height:54px;flex:0 0 54px;border:2px solid var(--gold);border-radius:16px;background:#fff;display:grid;place-items:center;box-shadow:0 4px 12px #00143c55}
+.brand-mark svg{width:43px;height:43px}
+header h1{font-size:22px;letter-spacing:.2px;margin:0;font-weight:800}
+header small{display:block;color:#d7e6ff;margin-top:3px}
+.status{font-size:12px;background:#e5f4eb;color:#145b2b;padding:8px 12px;border-radius:30px;font-weight:700}
+.wrap{max-width:1200px;margin:auto;padding:18px}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:16px;padding:7px;background:#e8eef8;border:1px solid #dce5f2;border-radius:14px}
+.tabs button,.btn{border:0;border-radius:10px;padding:11px 15px;background:#e8eef8;color:#17355f;font-weight:700;cursor:pointer;transition:background .15s,transform .15s}
+.tabs button.active,.btn.primary{background:linear-gradient(135deg,#124a9c,#1769d2);color:white;box-shadow:0 4px 10px #124a9c25}
+.btn.danger{background:#ffe7e4;color:#a3261a}
+.btn.small{padding:6px 9px;font-size:12px}
+button:active{transform:scale(.98)}
+.panel{background:white;border:1px solid var(--line);border-radius:16px;padding:17px;margin-bottom:16px;box-shadow:0 5px 18px #163d7010}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.stat{background:linear-gradient(145deg,#fff,#f4f8ff);border:1px solid var(--line);border-radius:14px;padding:16px}
+.stat b{font-size:23px;display:block;margin-top:6px;color:#103d80}
+.muted{color:var(--muted);font-size:13px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:12px}
+.product{border:1px solid var(--line);border-radius:13px;padding:13px;background:#fff}
+.product h3{font-size:15px;margin:0 0 6px}
+.price{font-size:19px;font-weight:800;color:var(--green)}
+.row{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.field{display:flex;flex-direction:column;gap:5px;margin-bottom:10px;flex:1;min-width:130px}
+input,select,textarea{width:100%;border:1px solid #cbd8e8;border-radius:10px;padding:11px;font:inherit;background:white;color:#15233b}
+input:focus,select:focus,textarea:focus{outline:2px solid #9bc2fa;border-color:#1769d2}
+label{font-size:13px;font-weight:700}
+.formrow{display:flex;gap:10px;flex-wrap:wrap}
+table{width:100%;border-collapse:collapse;font-size:14px}
+th,td{text-align:left;padding:11px 8px;border-bottom:1px solid var(--line)}
+th{color:var(--muted);font-size:12px}
+.tablewrap{overflow:auto}
+.hide{display:none!important}
+.qty{width:72px}
+.total{font-size:23px;font-weight:850;color:var(--green)}
+.notice{background:#edf5ff;border:1px solid #cbdffb;color:#17355f;padding:12px 14px;border-radius:12px;margin-bottom:14px}
+.empty{padding:30px;text-align:center;color:var(--muted)}
+footer{text-align:center;color:var(--muted);font-size:12px;padding:18px}
+h2{color:#102f62}
+@media(max-width:700px){
+ header{padding:15px 14px;gap:10px}
+ header h1{font-size:20px}
+ .brand-mark{width:48px;height:48px;flex-basis:48px}
+ .status{font-size:11px;padding:7px 10px}
+ .wrap{padding:12px}
+ .stats{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}
+ .stat{padding:13px}
+ .stat b{font-size:20px}
+ .panel{padding:13px;border-radius:14px}
+ .tabs{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;padding:6px;gap:6px}
+ .tabs::-webkit-scrollbar{display:none}
+ .tabs button{white-space:nowrap;flex:0 0 auto;padding:10px 12px;font-size:13px}
+ .formrow{gap:7px}
+ .field{min-width:100%}
+ .btn{min-height:42px}
+ table{min-width:580px}
+}
 @media print{body{background:white}body *{visibility:hidden!important}#invoiceView,#invoiceView *{visibility:visible!important}#invoiceView{display:block!important;position:absolute!important;left:0!important;top:0!important;width:100%!important;max-width:none!important;margin:0!important;padding:0!important;border:0!important}#invoiceView .noprint{display:none!important}}
 </style></head><body>
-<header><div><h1>🌿 Ahmed Traders</h1><small>Offline Wholesale Shop Manager · ₨ PKR · No internet required</small></div><span class="status" id="connection">● Offline-ready</span></header>
-<div class="wrap"><div class="notice"><b>Device-only data:</b> Your products, stock and sales are saved in this browser on this device. They do not automatically reach your online website or another phone. Use Backup regularly.</div>
+<header><div class="brand"><div class="brand-mark" aria-label="AT logo"><svg viewBox="0 0 100 100" role="img" aria-label="AT"><path d="M12 76 42 14 55 14 84 76H66L59 59H34L26 76Z" fill="#1264c7"/><path d="M40 44h17l-8-19z" fill="#fff"/><path d="M53 23h39v15H78v38H62V38H53z" fill="#e53935"/><path d="M13 83Q47 61 87 55" fill="none" stroke="#f4c542" stroke-width="5" stroke-linecap="round"/></svg></div><div><h1>Ahmed Traders</h1><small>Point of Sale · Inventory & Billing</small></div></div><span class="status" id="connection">● Offline-ready</span></header>
+<div class="wrap"><div class="notice"><b>Ahmed Traders POS:</b> Products and stock can sync to your cloud account when signed in. Sales and invoices are stored on this device, so please download backups regularly.</div>
 <div class="panel noprint"><div class="row"><div><b>Ahmed Traders cloud account</b><div class="muted">Sign in to sync products and stock across devices.</div></div><span class="status" id="cloudStatus">Not signed in</span></div><div id="authForm"><div class="formrow"><div class="field"><label>Email</label><input id="authEmail" type="email" autocomplete="username" placeholder="Your Supabase account email"></div><div class="field"><label>Password</label><input id="authPassword" type="password" autocomplete="current-password" placeholder="Your password"></div></div><div class="row"><button class="btn primary" id="loginButton" onclick="signIn()">Sign in</button><button class="btn" id="signupButton" onclick="signUp()">Create account</button></div></div><div id="signedInPanel" class="hide"><p id="signedInEmail" class="muted"></p><div class="row"><button class="btn primary" id="syncButton" onclick="syncProducts()">Sync products now</button><button class="btn" onclick="signOut()">Sign out</button></div></div><p id="supabaseStatus" class="muted" aria-live="polite">Your products and sales remain available offline. Sign in to enable product cloud sync.</p></div>
 <nav class="tabs noprint"><button class="active" data-tab="dashboard">Dashboard</button><button data-tab="sales">New Sale / POS</button><button data-tab="products">Products & Stock</button><button data-tab="history">Sales History</button><button data-tab="backup">Backup & Restore</button></nav>
 <section id="dashboard" class="page"><div class="stats"><div class="stat"><span class="muted">Products</span><b id="sProducts">0</b></div><div class="stat"><span class="muted">Stock units</span><b id="sStock">0</b></div><div class="stat"><span class="muted">Total sales</span><b id="sSales">₨0</b></div><div class="stat"><span class="muted">Invoices</span><b id="sOrders">0</b></div></div><div class="panel" style="margin-top:16px"><div class="row"><h2>Low stock</h2><span class="muted">5 units or less</span></div><div id="lowStock"></div></div><div class="panel"><h2>Recent sales</h2><div id="recentSales"></div></div></section>
